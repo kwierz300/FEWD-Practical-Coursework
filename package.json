@@ -1,0 +1,15 @@
+{
+  "name": "student-study-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Student Study Planner - run both parts (Express API + React app) from this folder. Each part can also be run from its own folder.",
+  "scripts": {
+    "postinstall": "node scripts/install.mjs",
+    "dev": "node scripts/dev.mjs",
+    "start": "node scripts/dev.mjs",
+    "seed": "node scripts/run.mjs server run seed",
+    "test": "node scripts/run.mjs server test && node scripts/run.mjs study-planner-frontend test",
+    "lint": "node scripts/run.mjs study-planner-frontend run lint",
+    "build": "node scripts/run.mjs study-planner-frontend run build"
+  }
+}
